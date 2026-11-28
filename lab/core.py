@@ -315,6 +315,9 @@ HOME = """
 <p>3. flag 每轮随机（进程启动时生成），抄答案没有意义。</p>
 <p>4. 别背 payload。每一关先写：入口 / sink / 探针 / 对照，再动手。</p>
 </div>
+<div class="card"><h3>复习模式</h3>
+<p>随机抽一关，只给业务场景，先说它属于哪一类。学的时候就在复习。</p>
+<p><a class="r-btn" href="/review">抽一题 ›</a></p></div>
 <div class="card"><h3>实训区</h3>
 <p>三套能整站浏览的仿真资产：书店 / 医院挂号 / 企业 OA，共 49 处问题，不告诉你位置。</p>
 <p><a class="r-btn" href="/r">进入实训区 ›</a></p></div>
