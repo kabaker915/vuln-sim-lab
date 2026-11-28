@@ -315,6 +315,9 @@ HOME = """
 <p>3. flag 每轮随机（进程启动时生成），抄答案没有意义。</p>
 <p>4. 别背 payload。每一关先写：入口 / sink / 探针 / 对照，再动手。</p>
 </div>
+<div class="card"><h3>实训区</h3>
+<p>三套能整站浏览的仿真资产：书店 / 医院挂号 / 企业 OA，共 49 处问题，不告诉你位置。</p>
+<p><a class="r-btn" href="/r">进入实训区 ›</a></p></div>
 <div class="card"><h3>六段式学习法</h3>
 <p>本质 → 成立条件 → 怎么发现 → 怎么验证 → 常见变形 → 修复。对应仓库里的笔记结构。</p></div>
 """
@@ -343,6 +346,12 @@ def dispatch(req):
             return fn(req)
     if req.path == "/" and req.method == "GET":
         return home()
+    if req.path == "/r" or req.path.startswith("/r/"):
+        from .ranges import dispatch as range_dispatch
+
+        out = range_dispatch(req)
+        if out is not None:
+            return out
     m = re.match(r"^/lab/([a-z0-9-]+)$", req.path)
     if m and req.method in ("GET", "POST"):
         lv = LEVELS.get(m.group(1))
