@@ -233,6 +233,9 @@ def layout(req, main_html):
 <div class="sub">本地仿真靶场 · {got}/{total} 关</div>
 <a class="lv" href="/">目录 / 规则</a>
 <a class="lv" href="/proto">网络协议</a>
+<a class="lv" href="/h3c">华三命令</a>
+<a class="lv" href="/recon">信息收集</a>
+<a class="lv" href="/chain">渗透一条龙</a>
 <a class="lv" href="/review">复习模式</a>
 {''.join(nav)}</aside>
 <main>{main_html}</main></body></html>"""
@@ -317,6 +320,12 @@ HOME = """
 <p>3. flag 每轮随机（进程启动时生成），抄答案没有意义。</p>
 <p>4. 别背 payload。每一关先写：入口 / sink / 探针 / 对照，再动手。</p>
 </div>
+<div class="card"><h3>华三命令 / ACL</h3>
+<p>Comware 风格 CLI：VLAN、Trunk、STP、VRRP、OSPF、BGP、ACL。判定看设备状态与报文模拟，同一目标多种写法都能过。</p>
+<p><a class="r-btn" href="/h3c">进命令练习 ›</a></p></div>
+<div class="card"><h3>信息收集 / 一条龙</h3>
+<p>八个阶段的信息收集清单（含命令与判据），以及七站式的渗透全流程。</p>
+<p><a class="r-btn" href="/recon">信息收集 ›</a>　<a class="r-btn ghost" href="/chain">一条龙 ›</a></p></div>
 <div class="card"><h3>网络协议</h3>
 <p>13 个协议：分层 / ARP / IPv4 子网 / ICMP / VLAN / STP / VRRP / OSPF / BGP / NAT / TCP / DNS / HTTP-TLS，四个带计算练习。</p>
 <p><a class="r-btn" href="/proto">进入协议区 ›</a></p></div>

@@ -27,6 +27,6 @@ for _cid, _name in [
     cat(_cid, _name)
 
 from . import levels_auth, levels_browser, levels_business, levels_file  # noqa: E402
-from . import levels_injection, levels_server, proto, review  # noqa: E402
+from . import guide, h3c, levels_injection, levels_server, proto, review  # noqa: E402
 
 __all__ = ["CATS", "LEVELS", "STATE", "HOST", "PORT"]
